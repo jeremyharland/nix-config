@@ -23,6 +23,7 @@ Host pinas
 Host supreme
   HostName 192.168.10.83
   User jeremy
+  ForwardAgent true
 
 Host *
   IdentityAgent "~/Library/Group Containers/2BUA8C4S2C.com.1password/t/agent.sock"
