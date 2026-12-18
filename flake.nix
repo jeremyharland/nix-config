@@ -74,10 +74,8 @@
           profile = "personal";
         };
 
-        # Update the hostname below to match `scutil --get LocalHostName`
-        # once set on the actual machine. TODO: fill in the real work email.
-        "Jeremys-Work-MacBook-Pro" = mkHost {
-          hostname = "Jeremys-Work-MacBook-Pro";
+        "MOSH-HL6HYPHHGY" = mkHost {
+          hostname = "MOSH-HL6HYPHHGY";
           username = "jeremyharland";
           gitUser = {
             name = "Jeremy Harland";
