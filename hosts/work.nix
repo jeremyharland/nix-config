@@ -8,11 +8,15 @@
   ];
 
   homebrew.brews = [
+    "libpq"
   ];
 
   home-manager.users.jeremyharland = {
     home.packages = with pkgs; [
       gmp
+      postgresql
     ];
+
+    programs.zsh.sessionVariables.MSH_ROOT = "$HOME/development/hairmop";
   };
 }

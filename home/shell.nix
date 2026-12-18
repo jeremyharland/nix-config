@@ -23,6 +23,8 @@
       python = "python3";
       pip = "pip3";
       mkdir = "mkdir -p";
+      # granted: assume must be sourced to export creds into this shell
+      assume = "source assume";
 
       # navigation
       ".." = "cd ..";

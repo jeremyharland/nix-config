@@ -6,6 +6,7 @@
     opencode
     htop
     gh
+    granted
     lazygit
     lazydocker
     mise
@@ -15,6 +16,7 @@
     speedtest-cli
     wget
     eza
+    ngrok
     zsh-completions
     inputs.meridian.packages.${pkgs.system}.meridian
   ];
